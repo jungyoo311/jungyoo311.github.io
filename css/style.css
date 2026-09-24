@@ -322,6 +322,17 @@ html[data-theme="light"] .profile-photo:focus-visible {
   clear: both;
 }
 
+.intro-code {
+  max-width: 100%;
+  margin: 1rem 0;
+  overflow-x: auto;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
 .news {
   margin-top: 2rem;
 }
