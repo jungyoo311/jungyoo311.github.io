@@ -37,6 +37,23 @@
 
     <article class="page-section">
       <div class="project-item">
+        <div class="title">Fault-Tolerant Dexterous Manipulation</div>
+        <div class="project-meta">Ongoing Research</div>
+        <ul>
+          <li>Developing a world action model (WAM) for in-hand cube reorientation with the Wuji Hand 2 under finger failures.</li>
+          <li>Modeled finger joint torques and implemented torque feedback in MuJoCo, reducing peak motor load on the supporting finger from <strong>49% to 35% of its limit</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="project-item">
+        <div class="title">Robot Policy Learning &amp; Inference Optimization</div>
+        <ul>
+          <li>Implemented INT8 quantization for Pi0.5 inference in SGLang, reducing median inference latency by <strong>16% on an NVIDIA RTX A6000</strong>. Built a closed-loop LIBERO benchmark to measure task success. <a href="https://github.com/sgl-project/sglang/pull/53481">Quantization PR</a> · <a href="https://github.com/sgl-project/sglang/pull/54802">Benchmark PR</a></li>
+          <li>Applied Diffusion Policy to cup placement on a Franka Panda using demonstrations collected with iPhUMI, a handheld gripper with pose tracking.</li>
+        </ul>
+      </div>
+
+      <div class="project-item">
         <div class="title">Learning-based Visual Inertial Odometry</div>
         <p>Fused camera and IMU data for visual-inertial odometry with loop closure.</p>
       </div>
