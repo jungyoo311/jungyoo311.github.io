@@ -48,16 +48,25 @@
         <pre class="intro-code"><code>me = "".join(["🏎️", "🤖", "🧑🏻‍💻"]) if coffee else "😴"</code></pre>
         <p>You can check my <a href="assets/pdf/Jeongmoo_Yoo_RESUME.pdf" target="_blank" rel="noopener noreferrer">CV</a>.</p>
         <p>
-          I’m a Master’s student in Computer Science at the University of Maryland, advised by <a href="https://ruoshiliu.github.io/" target="_blank" rel="noopener noreferrer">Prof. Ruoshi Liu</a>. My research focuses on robotics and embodied AI.
+          I’m a master’s student in computer science at the University of Maryland, College Park, advised by <a href="https://ruoshiliu.github.io/" target="_blank" rel="noopener noreferrer">Prof. Ruoshi Liu</a>. I study how robots learn to manipulate objects and adapt when their physical capabilities change.
         </p>
         <p>
-          My research interests lie in robot perception and policy learning for real-world manipulation, particularly with dexterous robotic hands and low-cost robotic hardware.
+          My current research asks how a robotic hand can keep turning an object when one finger stops working. I train policies in simulation and develop action-conditioned world models that predict how each finger will move so the hand can plan compensating actions.
         </p>
         <p>
-          I’m interested in how robots acquire and generalize manipulation skills, and how learned policies adapt to changes in robot morphology and physical capabilities.
+          I also work on transferring skills from handheld demonstrations to real robots and evaluating how inference optimizations affect the success of vision-language-action policies.
         </p>
         <p>Outside of research, I love making coffee, so I built a little <a href="https://coffee.jeongmy.com/" target="_blank" rel="noopener noreferrer">pour-over timer</a>. ☕</p>
       </div>
+
+      <section class="education-section">
+        <h2>Recent Projects</h2>
+        <ul>
+          <li><a href="projects.html#dexterous-manipulation">Fault-tolerant manipulation</a> — In simulation, I improved in-hand reorientation success from 37% to 84% with one finger disabled on the Wuji Hand 2.</li>
+          <li><a href="projects.html#sglang">SGLang</a> — I reduced Pi0.5 inference latency by 16% with INT8 quantization and built a closed-loop benchmark to measure task success.</li>
+          <li><a href="projects.html#imitation-learning">Imitation learning</a> — A Franka Panda trained on handheld and teleoperated demonstrations placed a cup successfully in 37 of 40 trials.</li>
+        </ul>
+      </section>
 
       <section class="education-section">
         <h2>Education</h2>

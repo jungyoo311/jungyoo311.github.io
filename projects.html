@@ -36,26 +36,36 @@
     </div>
 
     <article class="page-section">
-      <div class="project-item">
+      <div class="project-item" id="dexterous-manipulation">
         <div class="title">Fault-Tolerant Dexterous Manipulation</div>
         <div class="project-meta">Ongoing Research</div>
         <ul>
-          <li>Developing a world action model (WAM) for in-hand cube reorientation with the Wuji Hand 2 under finger failures.</li>
+          <li>Trained a PPO policy across 2,048 parallel Wuji Hand 2 simulations. Coupling finger movements and redesigning the reward raised in-hand reorientation success from <strong>37% to 84%</strong> with one finger disabled.</li>
+          <li>Developing an action-conditioned world model for planning compensating motions. Representing each joint as a token reduced one-step prediction error by <strong>32%</strong> compared with an MLP baseline.</li>
           <li>Modeled finger joint torques and implemented torque feedback in MuJoCo, reducing peak motor load on the supporting finger from <strong>49% to 35% of its limit</strong>.</li>
+          <li>In <a href="https://github.com/jungyoo311/dex-rehab">Dex-Rehab</a>, I explored whether a coupled finger can help maintain a grasp when two index finger joints lose motor drive. The repository includes the design iterations, simulation traces, and analysis script.</li>
         </ul>
       </div>
 
-      <div class="project-item">
-        <div class="title">Robot Policy Learning &amp; Inference Optimization</div>
+      <div class="project-item" id="sglang">
+        <div class="title">Robot Policy Inference and Evaluation in SGLang</div>
         <ul>
           <li>Implemented INT8 quantization for Pi0.5 inference in SGLang, reducing median inference latency by <strong>16% on an NVIDIA RTX A6000</strong>. Built a closed-loop LIBERO benchmark to measure task success. <a href="https://github.com/sgl-project/sglang/pull/53481">Quantization PR</a> · <a href="https://github.com/sgl-project/sglang/pull/54802">Benchmark PR</a></li>
-          <li>Applied Diffusion Policy to cup placement on a Franka Panda using demonstrations collected with iPhUMI, a handheld gripper with pose tracking.</li>
+          <li>Used paired episodes and bootstrap confidence intervals to measure changes in task success. Fixing an action chunk length mismatch between SGLang and OpenPI raised Pi0.5 success on LIBERO-10 from <strong>87.9% to 91.4%</strong> across 1,500 paired episodes.</li>
+        </ul>
+      </div>
+
+      <div class="project-item" id="imitation-learning">
+        <div class="title">Imitation Learning from Handheld Demonstrations</div>
+        <ul>
+          <li>Collected 140 demonstrations with iPhUMI, an iPhone-tracked handheld gripper. Training a Diffusion Policy on both handheld and teleoperated demonstrations reduced held-out gripper error from 16.2 to 8.3 mm compared with training on robot data alone.</li>
+          <li>Deployed the policy on a Franka Panda using ROS 2. After correcting a calibration error, the robot placed a cup successfully in <strong>37 of 40 trials</strong>.</li>
         </ul>
       </div>
 
       <div class="project-item">
-        <div class="title">Learning-based Visual Inertial Odometry</div>
-        <p>Fused camera and IMU data for visual-inertial odometry with loop closure.</p>
+        <div class="title"><a href="https://github.com/jungyoo311/Visual-Inertial-Odometry">Learning-based Visual-Inertial Odometry</a></div>
+        <p>Built a ROS 2 pipeline around VINS-Fusion with learned feature selection and adaptive non-maximum suppression.</p>
       </div>
 
       <div class="project-item">
